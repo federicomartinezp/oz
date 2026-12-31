@@ -49,22 +49,22 @@ const corazon = (cx, cy, s) => muestrear(Array.from({ length: 200 }, (_, i) => {
   return [cx - s * Math.sin(t) ** 3, cy + s * (13 * Math.cos(t) - 5 * Math.cos(2 * t) - 2 * Math.cos(3 * t) - Math.cos(4 * t)) / 16];
 }), false);
 
-const LILA = '#cbb8ff', MANDARINA = '#ff6426', MAGENTA = '#db0a52', MANTECA = '#ffe27a', CHICLE = '#ff9ec4', VINO = '#3d0520', BLANCO = '#ffffff', GRIS = '#7a4a60';
+const CIELO = '#bfdfff', NARANJA = '#ff7a1f', COBALTO = '#1736c9', MANTECA = '#ffe08a', DURAZNO = '#ffc48c', MARINO = '#0b1740', BLANCO = '#ffffff', GRIS = '#4c5878';
 const OX = -1.62, OR = 1.08, GORDO = .84;
 const letraO = { pts: circulo(OX, 0, OR), d: GORDO, g: GORDO, z: 0 };
 const letraZ = { pts: abierta([[.42, 1.1], [2.72, 1.1], [.42, -1.1], [2.82, -1.1]], .24), d: .8, g: .76, z: 0 };
 const A45 = Math.SQRT1_2;
 // fondo, color de cada tubo, color del texto y del botón
 const FORMAS = [
-  { a: letraO, b: letraZ, w: 6.4, h: 3, bg: LILA, ca: MANDARINA, cb: MAGENTA, tx: VINO },
-  { a: { pts: marco(4.7, 3.05, .3), d: .34, g: .2, z: 0 }, b: { pts: abierta([[-2.2, 1.06], [2.2, 1.06]]), d: .1, g: .07, z: .04 }, w: 4.9, h: 3.2, bg: MANDARINA, ca: LILA, cb: VINO, tx: VINO },
-  { a: { pts: marco(1.85, 3.7, .36), d: .36, g: .2, z: 0 }, b: { pts: abierta([[-.2, 1.5], [.2, 1.5]]), d: .1, g: .13, z: .08 }, w: 2.6, h: 3.8, bg: VINO, ca: CHICLE, cb: MANDARINA, tx: BLANCO },
-  { a: { pts: circulo(-.35, .35, 1.4), d: .4, g: .34, z: 0 }, b: { pts: abierta([[-.35 + 1.5 * A45, .35 - 1.5 * A45], [1.75, -1.75]]), d: .5, g: .5, z: 0 }, w: 3.8, h: 3.8, bg: CHICLE, ca: MAGENTA, cb: MANDARINA, tx: VINO },
-  { a: { pts: marco(2.8, 3.6, .3), d: .34, g: .2, z: 0 }, b: { pts: corazon(1.35, -1.15, .56), d: .4, g: .34, z: .5 }, w: 3.9, h: 3.8, bg: MANTECA, ca: VINO, cb: MAGENTA, tx: VINO },
-  { a: { pts: circulo(2.2, 1.35, .34), d: .26, g: .26, z: 0 }, b: { pts: abierta([[-2.35, -1.35], [-1.35, -.35], [-.6, -.85], [.45, .5], [1.0, .1], [1.9, 1.06]], .24), d: .36, g: .36, z: 0 }, w: 5.1, h: 3.4, bg: MAGENTA, ca: LILA, cb: MANTECA, tx: BLANCO },
-  { a: letraO, b: letraZ, w: 6.4, h: 3, bg: LILA, ca: MANDARINA, cb: MAGENTA, tx: VINO },
+  { a: letraO, b: letraZ, w: 6.4, h: 3, bg: CIELO, ca: NARANJA, cb: COBALTO, tx: MARINO },
+  { a: { pts: marco(4.7, 3.05, .3), d: .34, g: .2, z: 0 }, b: { pts: abierta([[-2.2, 1.06], [2.2, 1.06]]), d: .1, g: .07, z: .04 }, w: 4.9, h: 3.2, bg: NARANJA, ca: CIELO, cb: MARINO, tx: MARINO },
+  { a: { pts: marco(1.85, 3.7, .36), d: .36, g: .2, z: 0 }, b: { pts: abierta([[-.2, 1.5], [.2, 1.5]]), d: .1, g: .13, z: .08 }, w: 2.6, h: 3.8, bg: MARINO, ca: CIELO, cb: NARANJA, tx: BLANCO },
+  { a: { pts: circulo(-.35, .35, 1.4), d: .4, g: .34, z: 0 }, b: { pts: abierta([[-.35 + 1.5 * A45, .35 - 1.5 * A45], [1.75, -1.75]]), d: .5, g: .5, z: 0 }, w: 3.8, h: 3.8, bg: DURAZNO, ca: COBALTO, cb: NARANJA, tx: MARINO },
+  { a: { pts: marco(2.8, 3.6, .3), d: .34, g: .2, z: 0 }, b: { pts: corazon(1.35, -1.15, .56), d: .4, g: .34, z: .5 }, w: 3.9, h: 3.8, bg: MANTECA, ca: MARINO, cb: NARANJA, tx: MARINO },
+  { a: { pts: circulo(2.2, 1.35, .34), d: .26, g: .26, z: 0 }, b: { pts: abierta([[-2.35, -1.35], [-1.35, -.35], [-.6, -.85], [.45, .5], [1.0, .1], [1.9, 1.06]], .24), d: .36, g: .36, z: 0 }, w: 5.1, h: 3.4, bg: COBALTO, ca: CIELO, cb: MANTECA, tx: BLANCO },
+  { a: letraO, b: letraZ, w: 6.4, h: 3, bg: CIELO, ca: NARANJA, cb: COBALTO, tx: MARINO },
 ];
-const CONTACTO = { bg: VINO, ca: MANDARINA, cb: LILA, tx: BLANCO };
+const CONTACTO = { bg: MARINO, ca: NARANJA, cb: CIELO, tx: BLANCO };
 for (const f of [...FORMAS, CONTACTO]) for (const k of ['bg', 'ca', 'cb']) f[k] = new THREE.Color(f[k]);
 
 /* ---------- Geometría ---------- */
@@ -141,37 +141,37 @@ const barra = (x, X, Y, W, H, col) => { x.fillStyle = col; x.beginPath(); x.roun
 const escribir = (x, texto, X, Y, tam, col, peso = 400, fam = 'Hanken Grotesk') => { x.fillStyle = col; x.font = `${peso} ${tam}px "${fam}"`; x.fillText(texto, X, Y); };
 const texBuscador = () => lienzo(1024, 1024, x => {
   x.fillStyle = '#fff'; x.fillRect(0, 0, 1024, 1024);
-  barra(x, 150, 196, 724, 112, '#f3ecf1');
-  escribir(x, 'lo que hacés, cerca mío', 200, 268, 48, VINO);
-  x.strokeStyle = MAGENTA; x.lineWidth = 8; x.lineCap = 'round';
+  barra(x, 150, 196, 724, 112, '#eaf0f8');
+  escribir(x, 'lo que hacés, cerca mío', 200, 268, 48, MARINO);
+  x.strokeStyle = COBALTO; x.lineWidth = 8; x.lineCap = 'round';
   x.beginPath(); x.arc(808, 246, 19, 0, 7); x.moveTo(822, 260); x.lineTo(838, 276); x.stroke();
   x.translate(34, -8);
-  escribir(x, 'Patrocinado', 130, 400, 38, VINO, 500);
-  x.fillStyle = MANDARINA; x.beginPath(); x.arc(172, 474, 42, 0, 7); x.fill();
+  escribir(x, 'Patrocinado', 130, 400, 38, MARINO, 500);
+  x.fillStyle = NARANJA; x.beginPath(); x.arc(172, 474, 42, 0, 7); x.fill();
   x.strokeStyle = '#fff'; x.lineWidth = 13; x.beginPath(); x.arc(172, 474, 17, 0, 7); x.stroke();
-  escribir(x, 'Tu negocio', 236, 466, 42, VINO, 500);
+  escribir(x, 'Tu negocio', 236, 466, 42, MARINO, 500);
   escribir(x, 'tunegocio.com.ar', 236, 508, 36, GRIS);
-  escribir(x, 'Tu negocio, primero', 128, 606, 58, MAGENTA, 500, 'Unbounded');
-  escribir(x, 'Justo lo que estaban buscando.', 130, 672, 44, VINO);
-  barra(x, 130, 716, 212, 92, MAGENTA); escribir(x, 'Llamar', 172, 776, 42, '#fff', 500);
-  barra(x, 362, 716, 300, 92, '#f3ecf1'); escribir(x, 'Cómo llegar', 404, 776, 42, VINO, 500);
+  escribir(x, 'Tu negocio, primero', 128, 606, 58, COBALTO, 500, 'Unbounded');
+  escribir(x, 'Justo lo que estaban buscando.', 130, 672, 44, MARINO);
+  barra(x, 130, 716, 212, 92, COBALTO); escribir(x, 'Llamar', 172, 776, 42, '#fff', 500);
+  barra(x, 362, 716, 300, 92, '#eaf0f8'); escribir(x, 'Cómo llegar', 404, 776, 42, MARINO, 500);
 });
 const texNavegador = () => lienzo(1800, 128, x => {
   x.fillStyle = '#ffffff'; x.fillRect(0, 0, 1800, 128);
-  [60, 104, 148].forEach((c, i) => { x.fillStyle = [MAGENTA, MANTECA, LILA][i]; x.beginPath(); x.arc(c, 64, 13, 0, 7); x.fill(); });
+  [60, 104, 148].forEach((c, i) => { x.fillStyle = [COBALTO, MANTECA, CIELO][i]; x.beginPath(); x.arc(c, 64, 13, 0, 7); x.fill(); });
   x.fillStyle = GRIS; x.font = '400 46px "Hanken Grotesk"'; x.fillText('tractionservicios.com.ar', 220, 79);
 });
 const texAnuncio = () => lienzo(1024, 1330, x => {
   x.fillStyle = '#ffffff'; x.fillRect(0, 0, 1024, 1330);
-  x.fillStyle = MANDARINA; x.beginPath(); x.arc(112, 104, 48, 0, 7); x.fill();
+  x.fillStyle = NARANJA; x.beginPath(); x.arc(112, 104, 48, 0, 7); x.fill();
   x.strokeStyle = '#fff'; x.lineWidth = 14; x.beginPath(); x.arc(112, 104, 20, 0, 7); x.stroke();
-  x.fillStyle = VINO; x.font = '500 42px "Hanken Grotesk"'; x.fillText('Tu negocio', 186, 98);
+  x.fillStyle = MARINO; x.font = '500 42px "Hanken Grotesk"'; x.fillText('Tu negocio', 186, 98);
   x.fillStyle = GRIS; x.font = '400 34px "Hanken Grotesk"'; x.fillText('Publicidad', 186, 142);
-  x.fillStyle = LILA; x.fillRect(0, 208, 1024, 860);
+  x.fillStyle = CIELO; x.fillRect(0, 208, 1024, 860);
   x.lineCap = x.lineJoin = 'round'; x.lineWidth = 128;
-  x.strokeStyle = MANDARINA; x.beginPath(); x.arc(320, 640, 150, 0, 7); x.stroke();
-  x.strokeStyle = MAGENTA; x.beginPath(); x.moveTo(610, 490); x.lineTo(850, 490); x.lineTo(610, 790); x.lineTo(860, 790); x.stroke();
-  barra(x, 60, 1124, 904, 132, MAGENTA); escribir(x, 'Enviar mensaje', 366, 1206, 48, '#fff', 500);
+  x.strokeStyle = NARANJA; x.beginPath(); x.arc(320, 640, 150, 0, 7); x.stroke();
+  x.strokeStyle = COBALTO; x.beginPath(); x.moveTo(610, 490); x.lineTo(850, 490); x.lineTo(610, 790); x.lineTo(860, 790); x.stroke();
+  barra(x, 60, 1124, 904, 132, COBALTO); escribir(x, 'Enviar mensaje', 366, 1206, 48, '#fff', 500);
 });
 
 /* ---------- Escena ---------- */
@@ -311,6 +311,9 @@ export function crearEscena(canvas) {
     // el sitio se recorre solo dentro del marco
     web.offset.y = lerp(1 - tramo, .3, clamp(S.web));
 
+    // la sombra acompaña el tamaño de la pieza: pegada y nítida también en el celular
+    const tam = grupo.scale.x, area = Math.max(3.5, 9 * Math.min(1, tam + .15)), cs = sol.shadow.camera;
+    pared.position.z = -1.45 * tam; cs.left = -area; cs.right = area; cs.top = area * .78; cs.bottom = -area * .78; cs.updateProjectionMatrix();
     pared.material.opacity = .4 * Math.min(1, S.b) * (1 - clamp(q * 4)); pared.visible = q < .25;
     camera.position.z = CAM * Math.pow(.035, q);
     renderer.render(scene, camera);
