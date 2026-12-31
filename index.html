@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OZ | Webs, aplicaciones y anuncios</title>
+  <meta name="description" content="Diseñamos webs y aplicaciones, y las hacemos crecer con Google Ads, Meta Ads y Google Analytics.">
+  <meta name="theme-color" content="#cbb8ff">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="OZ | Webs, aplicaciones y anuncios">
+  <meta property="og:description" content="Diseñamos tu web. Traemos a tus clientes.">
+  <meta property="og:image" content="https://federicomartinezp.github.io/oz/img/og.jpg">
+  <meta property="og:url" content="https://federicomartinezp.github.io/oz/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23cbb8ff'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23ff6426' stroke-width='7'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&family=Unbounded:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js"}}</script>
+</head>
+<body>
+  <a class="skip" href="#clientes">Ir al contenido</a>
+
+  <div class="fondo" aria-hidden="true"><canvas id="escena"></canvas></div>
+
+  <header class="barra">
+    <a class="logo" href="#inicio" aria-label="OZ, inicio">
+      <svg viewBox="0 0 66 32" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="10.5"/><path d="M42 5.5h17L42 26.5h18"/></svg>
+    </a>
+    <nav aria-label="Principal">
+      <a href="#servicios" data-ir="1">Servicios</a>
+      <a href="#clientes">Clientes</a>
+      <a href="#packs">Packs</a>
+    </nav>
+    <a class="boton boton-chico" href="#contacto">Pedir presupuesto</a>
+  </header>
+
+  <main>
+    <section class="recorrido" id="inicio">
+      <div class="escenario">
+        <div class="portada">
+          <h1>Diseñamos tu web.<br>Traemos a tus clientes.</h1>
+          <a class="boton" href="#contacto">Pedir presupuesto</a>
+        </div>
+
+        <div class="capitulos" id="servicios">
+          <article class="capitulo">
+            <h2>Páginas web</h2>
+            <p>Rápidas, claras y hechas para tu marca.</p>
+          </article>
+          <article class="capitulo">
+            <h2>Aplicaciones</h2>
+            <p>Tu idea, en el celular de tus clientes.</p>
+          </article>
+          <article class="capitulo">
+            <h2>Google Ads</h2>
+            <p>Aparecés justo cuando te buscan.</p>
+          </article>
+          <article class="capitulo">
+            <h2>Meta Ads</h2>
+            <p>Tu marca en Instagram y Facebook, frente a la gente indicada.</p>
+          </article>
+          <article class="capitulo">
+            <h2>Google Analytics</h2>
+            <p>Ves qué funciona y dónde conviene invertir.</p>
+          </article>
+        </div>
+
+        <div class="indice" role="group" aria-label="Servicios">
+          <button type="button" data-ir="1">Web</button>
+          <button type="button" data-ir="2">Apps</button>
+          <button type="button" data-ir="3">Google Ads</button>
+          <button type="button" data-ir="4">Meta Ads</button>
+          <button type="button" data-ir="5">Analytics</button>
+        </div>
+
+        <div class="iris" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="clientes claro" id="clientes">
+      <h2>Ya están online</h2>
+
+      <article class="caso">
+        <a href="https://www.tractionservicios.com.ar/" target="_blank" rel="noopener" aria-label="Abrir el sitio de Traction Servicios en una pestaña nueva">
+          <div class="ventana"><img src="img/traction.jpg" width="2048" height="4039" alt="Sitio de Traction Servicios en computadora"></div>
+          <div class="celu"><img src="img/traction-m.jpg" width="390" height="844" alt="El mismo sitio en el celular" loading="lazy"></div>
+        </a>
+        <div class="ficha">
+          <h3>Traction Servicios</h3>
+          <p>Climatización y transporte en Neuquén</p>
+        </div>
+      </article>
+
+      <article class="caso caso-izq">
+        <a href="https://drysur.com.ar/" target="_blank" rel="noopener" aria-label="Abrir el sitio de DRYSUR en una pestaña nueva">
+          <div class="ventana"><img src="img/drysur.jpg" width="1280" height="1480" alt="Sitio de DRYSUR en computadora" loading="lazy"></div>
+          <div class="celu"><img src="img/drysur-m.jpg" width="390" height="844" alt="El mismo sitio en el celular" loading="lazy"></div>
+        </a>
+        <div class="ficha">
+          <h3>DRYSUR</h3>
+          <p>Construcción en seco en la Patagonia</p>
+        </div>
+      </article>
+
+      <article class="caso">
+        <a href="https://oz-blue.vercel.app/quizz/" target="_blank" rel="noopener" aria-label="Abrir el juego de Fundación Crea en una pestaña nueva">
+          <div class="ventana"><img src="img/crea.jpg" width="1280" height="800" alt="Juego Alerta Sodio en computadora" loading="lazy"></div>
+          <div class="celu"><img src="img/crea-m.jpg" width="1000" height="2076" alt="El mismo juego en el celular" loading="lazy"></div>
+        </a>
+        <div class="ficha">
+          <h3>Fundación Crea</h3>
+          <p>Un juego para aprender sobre el sodio</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="packs claro" id="packs">
+      <h2>Un pack, todo el año resuelto</h2>
+      <div class="paneles">
+        <article class="panel" data-pack="Básico">
+          <svg class="panel-letra" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="54" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="100" cy="100" r="66"/></svg>
+          <button class="panel-abrir" type="button" aria-expanded="false"><h3>Básico</h3></button>
+          <div class="panel-cuerpo">
+            <p>Una página para que te encuentren y te escriban.</p>
+            <ul><li>Diseño con tu marca</li><li>WhatsApp integrado</li><li>Una ronda de ajustes</li></ul>
+            <a class="boton" href="#contacto">Elegir Básico</a>
+          </div>
+        </article>
+        <article class="panel" data-pack="Avanzado">
+          <svg class="panel-letra" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="54" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M40 42h118L40 158h122"/></svg>
+          <button class="panel-abrir" type="button" aria-expanded="true"><h3>Avanzado</h3></button>
+          <div class="panel-cuerpo">
+            <p>Un sitio completo, listo para aparecer en Google.</p>
+            <ul><li>Varias páginas</li><li>Formularios de contacto</li><li>Te guiamos con el contenido</li></ul>
+            <a class="boton" href="#contacto">Elegir Avanzado</a>
+          </div>
+        </article>
+        <article class="panel" data-pack="Premium">
+          <svg class="panel-letra" viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="54" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(0 50) scale(.5)"><circle cx="100" cy="100" r="66"/></g><g transform="translate(98 50) scale(.5)"><path d="M40 42h118L40 158h122"/></g></svg>
+          <button class="panel-abrir" type="button" aria-expanded="false"><h3>Premium</h3></button>
+          <div class="panel-cuerpo">
+            <p>Web avanzada, con datos para decidir.</p>
+            <ul><li>Reportes mensuales</li><li>Reservas, catálogos o paneles</li><li>Seguimiento continuo</li></ul>
+            <a class="boton" href="#contacto">Elegir Premium</a>
+          </div>
+        </article>
+      </div>
+      <p class="incluye">Todos incluyen dominio, correo, seguridad, copias y servidores. Los anuncios y las aplicaciones se presupuestan según tu proyecto.</p>
+    </section>
+
+    <section class="contacto" id="contacto">
+      <form id="formulario">
+        <h2>Contanos qué necesitás</h2>
+        <p class="frase">
+          Tengo <label><span class="oculto">Nombre de tu negocio</span><input name="negocio" type="text" placeholder="nombre de tu negocio" autocomplete="organization" maxlength="60"></label>
+          y quiero <label><span class="oculto">Qué necesitás</span><select name="necesidad">
+            <option>una web nueva</option><option>mejorar mi web</option><option>una aplicación</option><option>anuncios en Google</option><option>anuncios en Meta</option></select></label>.
+          <span class="frase-pack">Me interesa el pack <label><span class="oculto">Pack</span><select name="pack">
+            <option value="">que me recomienden</option><option>Básico</option><option>Avanzado</option><option>Premium</option></select></label>.</span>
+        </p>
+        <button class="boton" type="submit">Escribir por WhatsApp</button>
+        <p class="nota">Te respondemos con una propuesta en 24 h.</p>
+      </form>
+      <footer>
+        <span>© <span id="anio">2026</span> OZ</span>
+        <a href="https://wa.me/5492215044709" target="_blank" rel="noopener">+54 9 221 504 4709</a>
+      </footer>
+    </section>
+  </main>
+
+  <div class="cursor" aria-hidden="true">Abrir sitio</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/motion@12.23.12/dist/motion.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
